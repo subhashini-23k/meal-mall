@@ -25,7 +25,7 @@ export const Sidebar = () => {
       <nav className="flex flex-col gap-3">
 
         <NavLink
-          to="/"
+          to="/login"
           className={({ isActive }) =>
             `flex items-center gap-3 px-4 py-3 rounded-lg font-medium transition ${
               isActive
